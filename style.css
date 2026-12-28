@@ -1,0 +1,60 @@
+:root {
+  color-scheme: light dark;
+  --paper: light-dark(#fbf9fd, #1c1826);
+  --ink: light-dark(#2b2638, #efeaf7);
+  --soft: light-dark(#635b78, #aea5c4);
+  --line: light-dark(#ded5eb, #3a334b);
+  --link: light-dark(#6a45a8, #c9aef0);
+  --mono: ui-monospace, SFMono-Regular, Menlo, Consolas, "DejaVu Sans Mono", monospace;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font: 1.0625rem/1.6 system-ui, sans-serif;
+}
+
+main, footer { width: min(100% - 2.5rem, 62rem); margin-inline: auto; }
+
+a { color: var(--link); text-underline-offset: .2em; text-decoration-thickness: 1px; }
+a:hover { text-decoration-thickness: 2px; }
+a:focus-visible { outline: 3px solid var(--link); outline-offset: 3px; border-radius: 3px; }
+
+h1, h2, h3, p { margin: 0; text-wrap: pretty; }
+h1 { font-size: clamp(2.5rem, 7vw, 4.25rem); line-height: 1.05; letter-spacing: -.035em; }
+h2 { font-size: 1.75rem; line-height: 1.2; letter-spacing: -.02em; }
+h3 { font-size: 1.0625rem; }
+img { display: block; max-width: 100%; height: auto; }
+
+section { padding-block: clamp(2.5rem, 7vw, 4.5rem); border-top: 1px solid var(--line); }
+
+.intro { padding-top: clamp(2.5rem, 8vw, 5.5rem); border: 0; }
+.intro p { max-width: 38em; margin-top: 1.25rem; font-size: 1.1875rem; }
+.intro img { width: 100%; margin-top: 2.5rem; border-radius: 18px; }
+.links { display: flex; flex-wrap: wrap; gap: .25rem 1.5rem; margin: 1.5rem 0 0; padding: 0; list-style: none; }
+
+.lead { max-width: 38em; margin-top: .75rem; color: var(--soft); }
+
+.jobs { display: grid; gap: 1.75rem; margin: 2rem 0 0; padding: 0; list-style: none; }
+.jobs li { display: grid; grid-template-columns: 11rem 1fr; gap: .25rem 2rem; }
+.dates { color: var(--soft); font: .875rem/1.95 var(--mono); }
+.jobs p { max-width: 38em; color: var(--soft); }
+
+.shots { display: grid; grid-template-columns: 1fr 1fr; gap: 2.5rem 2rem; margin-top: 2.5rem; }
+figure { margin: 0; }
+figure img { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; object-position: top; border-radius: 10px; }
+figcaption { margin-top: .75rem; color: var(--soft); }
+figcaption a { font-weight: 650; }
+
+.more { display: grid; grid-template-columns: 1fr 1fr; gap: 1.25rem 2rem; margin: 2.5rem 0 0; }
+.more dt { font-weight: 650; }
+.more dd { margin: 0; color: var(--soft); }
+
+footer { padding-block: 2rem 3rem; border-top: 1px solid var(--line); color: var(--soft); }
+
+@media (max-width: 40rem) {
+  .jobs li, .shots, .more { grid-template-columns: 1fr; }
+}
