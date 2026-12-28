@@ -4,11 +4,11 @@ My website: one HTML page and one stylesheet, with no scripts and nothing to bui
 
 GitHub Pages publishes the default branch to [zaci.dev](https://zaci.dev).
 
-`media/keyboard.svg` is drawn from my real keymap by the script in [planck](https://github.com/scottzach1/planck):
+`media/keyboard.svg` is drawn from my keymap by the script in [planck](https://github.com/scottzach1/planck):
 
 ```sh
 python tools/draw.py --out keyboard.svg --type "hi, i'm zac." --type "founding engineer at marloo." \
-  --type "i write rust and python on linux." --type "yes, this is my real keyboard."
+  --type "i'm into security, ai, and scaling." --type "i build my own linux desktop."
 ```
 
 ## Author
